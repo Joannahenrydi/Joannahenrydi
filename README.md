@@ -1,96 +1,101 @@
 # Joanna Yu, PhD
 
-**Quantitative Research | Systematic Strategies | Derivatives Pricing | Financial Risk Modeling**
+**Quantitative Research | Systematic Investment | Derivatives Pricing | Quantitative Risk**
 
-I am a quantitative finance researcher with a PhD from The Hong Kong Polytechnic University, professional experience in securities and derivatives PnL analysis, and a prior Big Four audit background.
+[ORCID](https://orcid.org/0009-0001-1831-4302) · [LinkedIn](https://www.linkedin.com/in/jia-joanna-yu-phd-59a63a288/)
 
-My research combines mathematical modeling, statistical learning, financial optimization, and computational methods to investigate investment strategies, financial instruments, and risk management under realistic market and regulatory constraints.
+Quantitative finance researcher with a PhD from The Hong Kong Polytechnic University, securities industry experience in derivatives PnL and trade-level financial analysis, and a prior Big Four background.
 
-## Research Interests
+My research integrates mathematical modeling, statistical learning, numerical methods, and constrained optimization across systematic investment, derivatives valuation, and financial risk management.
 
-### P-Measure: Systematic Investment Research
+## Selected Research & Key Findings
 
-- Cross-asset time-series momentum
-- Statistical arbitrage and relative value
-- Portfolio construction and optimization
-- State-space models and Kalman filtering
-- Transaction cost modeling and execution constraints
-- Out-of-sample validation and strategy robustness
+### Systematic Investment Research
 
-### Q-Measure: Derivatives Pricing Research
+| Project                                                                                             | Key Findings                                                                                | Research Status                      |
+| --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------ |
+| [Cross-Asset TSMOM](https://github.com/Joannahenrydi/cross-asset-tsmom)                             | Net Sharpe 1.076 under the specified transaction cost and borrow assumptions                | Frozen candidate                     |
+| [Portfolio Statistical Arbitrage](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) | v13 rejected by cost-aware admission; v14 requires point-in-time fundamental data           | Data-gated                           |
+| [Dual Momentum & Multi-Strategy](https://github.com/Joannahenrydi/dual-momentum-multi-strategy)     | Dual Momentum: net CAGR 10.26%, Sharpe 0.820; [50/50 Multi-Strategy](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1): net Sharpe 0.945        | Historical development               |
+| [Kalman Pairs Trading](https://github.com/Joannahenrydi/kalman-pairs-trading)                       | No candidate cleared cost-aware acceptance in the frozen audit; allocation remained in cash | Audit completed; candidates rejected |
 
-- Risk-neutral valuation
-- Monte Carlo simulation
-- Path-dependent structured products
-- Greeks and sensitivity analysis
-- Dynamic hedging and PnL attribution
-- Pricing model calibration and validation
+The TSMOM, Dual Momentum and Multi-Strategy results are based on reused 2017–2020 historical development data. Independent prospective validation remains pending.
 
-*Structured products pricing and hedging research is currently under development.*
+Dual Momentum incorporates 5 bps one-way transaction costs. TSMOM includes spread, slippage, square-root impact and a 1% annual short-borrow proxy. Multi-Strategy uses 5 bps one-way before square-root impact and a 1% annual short-borrow proxy.
 
-### Financial Risk & AI Research
+The Kalman Pairs audit covers 2023 to September 18, 2026.
 
-- Structural financial modeling
-- Regulatory capital and financial risk
-- Interpretable machine learning
-- Credit risk and fraud control
-- Constrained decision-making and optimization
+### Derivatives Pricing & Quantitative Risk
 
-## Selected Research Projects
+| Project                                                                                                               | Key Findings                                                                                       | Research Status             |
+| --------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | --------------------------- |
+| [Structured Products Pricing & Hedging](https://github.com/Joannahenrydi/structured-products-pricing-and-hedging)     | 61.84% RMSE reduction using control variates, from 0.19569 to 0.07467 at 16,384 payoff evaluations | Phase 1 benchmark validated |
+| [Quantitative Risk Modeling & Validation](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation) | Rolling 99% VaR: 13 exceptions across 1,250 observations, equivalent to a 1.04% exception rate     | Synthetic baseline verified |
 
-| Project | Research Focus |
-| --- | --- |
-| [Cross-Asset TSMOM](https://github.com/Joannahenrydi/cross-asset-tsmom) | Systematic alpha and cost-aware trend portfolios |
-| [Portfolio Statistical Arbitrage](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) | Relative value, factor constraints and point-in-time data gates |
-| [Structured Products Pricing & Hedging](https://github.com/Joannahenrydi/structured-products-pricing-and-hedging) | Risk-neutral pricing, model risk and hedging research |
-| [Quantitative Risk Modeling & Validation](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation) | VaR, expected shortfall, stress testing and Basel III |
-| [Dual Momentum & Multi-Strategy](https://github.com/Joannahenrydi/dual-momentum-multi-strategy) | Cross-asset allocation and [multi-strategy portfolio construction](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1) |
-| [Kalman Pairs Trading](https://github.com/Joannahenrydi/kalman-pairs-trading) | Cointegration screening and dynamic hedge ratios |
+Both benchmarks use synthetic inputs. The 1.04% VaR exception rate is descriptive. Kupiec, Christoffersen and ES backtesting and empirical validation remain pending. Snowball and FCN valuation, advanced pricing models and dynamic hedging remain under development.
 
-## Research Status & Key Findings
+## Research Portfolio
 
-The TSMOM, Dual Momentum and Multi-Strategy metrics are net historical backtest
-results from reused 2017–2020 development data. Independent prospective
-validation remains pending. The derivatives and risk benchmarks use synthetic inputs.
+| Research Domain                        | Core Methodologies                                                                                |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| **P-Measure Research**                 | Systematic alpha, statistical arbitrage, time-series modeling, portfolio optimization             |
+| **Q-Measure Research**                 | Risk-neutral valuation, Monte Carlo pricing, variance reduction, structured products and hedging  |
+| **Quantitative Risk**                  | VaR, expected shortfall, stress testing, model validation and regulatory capital                  |
+| **Financial AI & Structural Modeling** | Interpretable machine learning, mathematical optimization, credit risk and regulatory constraints |
 
-| Project | Key Finding & Evaluation Basis | Status |
-| --- | --- | --- |
-| TSMOM v33 T1 | Net Sharpe **1.076** in 2017–2020, with spread, slippage, square-root impact and a 1% annual borrow proxy. | Frozen candidate, prospective validation pending |
-| Portfolio Statistical Arbitrage | The v13 cost gate admitted no trades. The v14 design requires point-in-time fundamental data before backtesting. | v13 rejected, v14 data-gated |
-| Structured Products | Under the synthetic call benchmark, the control variate reduced RMSE from **0.19569 to 0.07467** at 16,384 payoff evaluations. | Phase 1 validated, Snowball and FCN pricing and hedging under development |
-| Quantitative Risk | Rolling 99% VaR recorded **13 exceptions in 1,250** synthetic observations (1.04%). | Synthetic baseline verified, empirical validation pending |
-| Dual Momentum | Net CAGR **10.26%**, Sharpe **0.820** in 2017–2020 with 5 bps one-way costs. | Historical development, prospective validation pending |
-| Multi-Strategy 50/50 | Net Sharpe **0.945** in 2017–2020 with 5 bps one-way before impact and a 1% annual short-borrow proxy. | Frozen development baseline, prospective validation pending |
-| Kalman Pairs | No candidate cleared cost-aware acceptance in the frozen audit covering 2023 to September 18, 2026. | Frozen audit completed, allocation stayed in cash |
+## Research Methodology
 
-## Research Principles
+**Statistical & Computational Methods**
 
-- Reproducibility over headline performance
-- Out-of-sample evidence over in-sample optimization
-- Explicit transaction costs and implementation constraints
-- Transparent reporting of negative research results
-- Frozen research protocols and model governance
+- Time-series analysis and state-space modeling
+- Kalman filtering and cointegration
+- Monte Carlo simulation and variance reduction
+- Statistical learning and interpretable AI
+- Mathematical and constrained portfolio optimization
+
+**Financial Modeling**
+
+- Systematic alpha and relative-value strategies
+- Transaction cost and execution-aware portfolio construction
+- Risk-neutral pricing and numerical valuation
+- Market risk measurement and model validation
+- Structural financial modeling and regulatory constraints
+
+**Research Governance**
+
+- Reproducible experiments and version-controlled configurations
+- Frozen research protocols and independent validation
+- Explicit implementation costs and data limitations
+- Transparent reporting of rejected models and negative results
 - Mathematical consistency and economic interpretability
 
-## Technical Expertise
+## Industry Experience
 
-**Programming:** Python, R, SQL, VBA
+**Securities & Derivatives**
 
-**Quantitative Methods:** Mathematical Optimization, Monte Carlo Simulation, Time-Series Analysis, Statistical Learning, Portfolio Optimization
+- Trade-level derivatives PnL analysis
+- Equity derivatives, options, TRS and structured products
+- Fixed-income instruments and financial asset valuation analysis
+- Financial data reconciliation and anomaly detection
+- Automated analytical controls and reporting workflows
 
-**Financial Products:** Equity Derivatives, Options, Total Return Swaps, Fixed Income and Structured Products
+**Big Four**
 
-## Education & Professional Background
+- Financial audit and internal controls
+- Financial reporting and risk assessment
+- Process automation and data analytics
+
+## Education & Qualifications
 
 - PhD — The Hong Kong Polytechnic University
 - Master's Degree — Waseda University
 - ACCA Affiliate
-- Securities Industry — Derivatives PnL & Financial Instruments
-- Big Four — Audit & Financial Risk Controls
+
+**Programming:** Python, R, SQL, VBA
 
 ## Academic & Professional Profiles
 
-- [ORCID — Publications and Research Profile](https://orcid.org/0009-0001-1831-4302)
+- [ORCID — Academic Research](https://orcid.org/0009-0001-1831-4302)
 - [LinkedIn — Professional Profile](https://www.linkedin.com/in/jia-joanna-yu-phd-59a63a288/)
 
-Open to opportunities in Quantitative Research, Systematic Investment Research, Desk Quant, Quantitative Risk, and Model Validation.
+**Research Opportunities:** Quantitative Research · Systematic Investment · Desk Quant · Quantitative Risk · Model Validation
