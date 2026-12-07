@@ -40,11 +40,28 @@ My research combines mathematical modeling, statistical learning, financial opti
 
 | Project | Research Focus |
 | --- | --- |
-| Cross-Asset TSMOM | Systematic momentum and volatility-aware portfolio construction |
-| Portfolio Statistical Arbitrage | Factor constraints, incremental trading costs and model robustness |
-| Dual Momentum & Multi-Strategy | Asset allocation, diversification and portfolio risk |
-| Kalman Pairs Trading | Dynamic state estimation and statistical arbitrage |
-| Structured Products Pricing & Hedging | Risk-neutral valuation and derivatives model risk |
+| [Cross-Asset TSMOM](https://github.com/Joannahenrydi/cross-asset-tsmom) | Systematic alpha and cost-aware trend portfolios |
+| [Portfolio Statistical Arbitrage](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) | Relative value, factor constraints and point-in-time data gates |
+| [Structured Products Pricing & Hedging](https://github.com/Joannahenrydi/structured-products-pricing-and-hedging) | Risk-neutral pricing, model risk and hedging research |
+| [Quantitative Risk Modeling & Validation](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation) | VaR, expected shortfall, stress testing and Basel III |
+| [Dual Momentum & Multi-Strategy](https://github.com/Joannahenrydi/dual-momentum-multi-strategy) | Cross-asset allocation and [multi-strategy portfolio construction](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1) |
+| [Kalman Pairs Trading](https://github.com/Joannahenrydi/kalman-pairs-trading) | Cointegration screening and dynamic hedge ratios |
+
+## Research Status & Key Findings
+
+The TSMOM, Dual Momentum and Multi-Strategy metrics are net historical backtest
+results from reused 2017–2020 development data. Independent prospective
+validation remains pending. The derivatives and risk benchmarks use synthetic inputs.
+
+| Project | Key Finding & Evaluation Basis | Status |
+| --- | --- | --- |
+| TSMOM v33 T1 | Net Sharpe **1.076** in 2017–2020, with spread, slippage, square-root impact and a 1% annual borrow proxy. | Frozen candidate, prospective validation pending |
+| Portfolio Statistical Arbitrage | The v13 cost gate admitted no trades. The v14 design requires point-in-time fundamental data before backtesting. | v13 rejected, v14 data-gated |
+| Structured Products | Under the synthetic call benchmark, the control variate reduced RMSE from **0.19569 to 0.07467** at 16,384 payoff evaluations. | Phase 1 validated, Snowball and FCN pricing and hedging under development |
+| Quantitative Risk | Rolling 99% VaR recorded **13 exceptions in 1,250** synthetic observations (1.04%). | Synthetic baseline verified, empirical validation pending |
+| Dual Momentum | Net CAGR **10.26%**, Sharpe **0.820** in 2017–2020 with 5 bps one-way costs. | Historical development, prospective validation pending |
+| Multi-Strategy 50/50 | Net Sharpe **0.945** in 2017–2020 with 5 bps one-way before impact and a 1% annual short-borrow proxy. | Frozen development baseline, prospective validation pending |
+| Kalman Pairs | No candidate cleared cost-aware acceptance in the frozen audit covering 2023 to September 18, 2026. | Frozen audit completed, allocation stayed in cash |
 
 ## Research Principles
 
@@ -71,8 +88,9 @@ My research combines mathematical modeling, statistical learning, financial opti
 - Securities Industry — Derivatives PnL & Financial Instruments
 - Big Four — Audit & Financial Risk Controls
 
-## Academic Research
+## Academic & Professional Profiles
 
-[ORCID — Publications and Research Profile](https://orcid.org/0009-0001-1831-4302)
+- [ORCID — Publications and Research Profile](https://orcid.org/0009-0001-1831-4302)
+- [LinkedIn — Professional Profile](https://www.linkedin.com/in/jia-joanna-yu-phd-59a63a288/)
 
 Open to opportunities in Quantitative Research, Systematic Investment Research, Desk Quant, Quantitative Risk, and Model Validation.
