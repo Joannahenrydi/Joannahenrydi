@@ -29,10 +29,10 @@ The Kalman Pairs audit covers 2023 to September 18, 2026.
 
 | Project                                                                                                               | Key Findings                                                                                       | Research Status             |
 | --------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | --------------------------- |
-| [Structured Products Pricing & Hedging](https://github.com/Joannahenrydi/structured-products-pricing-and-hedging)     | 61.84% RMSE reduction using control variates, from 0.19569 to 0.07467 at 16,384 payoff evaluations | Phase 1 benchmark validated |
+| [Structured Products Pricing & Hedging](https://github.com/Joannahenrydi/structured-products-pricing-and-hedging) | Synthetic Snowball / FCN prices: **1,005.91 / 1,008.23** per 1,000 notional. Daily Delta hedging reduced simulated P&L dispersion for both notes. | Single-name GBM pricing, Greeks and Delta hedging tested |
 | [Quantitative Risk Modeling & Validation](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation) | Rolling 99% VaR: 13 exceptions across 1,250 observations, equivalent to a 1.04% exception rate     | Synthetic baseline verified |
 
-Both benchmarks use synthetic inputs. The 1.04% VaR exception rate is descriptive. Kupiec, Christoffersen and ES backtesting and empirical validation remain pending. Snowball and FCN valuation, advanced pricing models and dynamic hedging remain under development.
+Both benchmarks use synthetic inputs. The 1.04% VaR exception rate is descriptive. Kupiec, Christoffersen and ES backtesting and empirical validation remain pending. Heston calibration, multi-name structured products and empirical hedge validation remain under development.
 
 ## Research Portfolio
 
