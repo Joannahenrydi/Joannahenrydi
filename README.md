@@ -19,6 +19,7 @@ Quantitative finance researcher with a PhD from The Hong Kong Polytechnic Univer
 ## Research publications
 
 **Risk Measurement, Funding Economics, and Regulatory-Constrained Product Allocation in OTC Derivatives Markets**
+
 Public working paper, v0.9.0 · [Figshare DOI](https://doi.org/10.6084/m9.figshare.35304436.v1) · [Research release](https://github.com/Joannahenrydi/otc-derivatives-working-paper/releases/tag/v0.9.0)
 
 The study compares local sensitivities with full revaluation for decisions on a synthetic derivatives book. Pricing validation uses 1,299 held-out SPXW call quotations across two dates. Product allocation is evaluated under proxy funding costs and hypothetical resource limits, including historical market shocks.
@@ -32,7 +33,7 @@ The study compares local sensitivities with full revaluation for decisions on a 
 
 ### Financial and regulatory economics
 
-- [**OTC Derivatives Regulation and Firm Performance**](https://github.com/Joannahenrydi/otc-derivatives-regulation-and-firm-performance) is an ongoing study of institutional decisions under regulatory and financial constraints, including capital allocation, product substitution and policy counterfactuals. Empirical causal validation remains open.
+- **OTC Derivatives Regulation and Firm Performance** is an ongoing research direction covering institutional decisions, capital allocation, product substitution and policy counterfactuals. Empirical causal validation remains open. [Public working paper and research artifacts](https://github.com/Joannahenrydi/otc-derivatives-working-paper).
 
 ### Quantitative risk and model validation
 
