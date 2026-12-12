@@ -16,7 +16,7 @@ Quantitative finance researcher with a PhD from The Hong Kong Polytechnic Univer
 | Financial & Regulatory Economics | Institutional decisions, structural models and policy counterfactuals |
 | P-Measure Research | Systematic investing, statistical arbitrage and portfolio construction |
 
-## Research publications
+## Research Reports
 
 **Risk Measurement, Funding Economics, and Regulatory-Constrained Product Allocation in OTC Derivatives Markets**
 
