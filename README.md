@@ -25,6 +25,7 @@ The holdout result belongs to **v19**. Each version below answers a different qu
 
 ## Further research
 
+- [**C++20 matching engine**](https://github.com/Joannahenrydi/kalman-pairs-trading/tree/main/cpp) · Price–time priority, partial fills, cancellation and differential testing against a Python book across 20,000 generated commands and 1,440 market snapshots.
 - [**Market microstructure**](https://github.com/Joannahenrydi/kalman-pairs-trading/tree/main/reports/microstructure) · A one-day ETHUSDT study contrasts short-horizon queue signals with adverse selection under simulated passive execution.
 - [Kalman ETF pairs](https://github.com/Joannahenrydi/kalman-pairs-trading) · No candidate passed the frozen cost screen. The simulated account stayed in cash.
 - [Dual momentum](https://github.com/Joannahenrydi/dual-momentum-multi-strategy) · Compare asset selection with the consolidated portfolio.
