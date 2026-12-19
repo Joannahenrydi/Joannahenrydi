@@ -11,7 +11,7 @@ I study how trading costs, portfolio constraints and funding change the value of
 | Research question | Evidence | Decision |
 | --- | --- | --- |
 | [Did cross-asset trend survive a holdout?](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test) | Net Sharpe fell from 0.927 in development to 0.150 in 2021–2024. Doubling costs on the same trades reduced it to 0.147. | Keep trading disabled. The strategy failed a subsequent start-date stability test. |
-| [Can softer factor limits rescue relative value?](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) | Development net Sharpe fell from −0.141 with exact neutrality to −0.652 with soft penalties. A separate incremental cost test admitted 0 of 201 decisions. | Reject v13. [A separate fundamental study](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage/tree/main/reports/predictability_b) found no clear 21-session edge for the blended score (rank IC −0.0040 across 35 dates). |
+| [Can softer factor limits rescue relative value?](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) | Development net Sharpe fell from −0.141 with exact neutrality to −0.652 with soft penalties. A separate incremental cost test admitted 0 of 201 decisions. | Reject v13. [A separate fundamental study](https://github.com/Joannahenrydi/fundamental-alpha-ml/tree/main/reports/predictability_b) found no clear 21-session edge for the blended score (rank IC −0.0040 across 35 dates). |
 | [What does combining two momentum strategies buy?](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1) | On reused 2017–2020 data, the 50/50 mix had a 10.35% drawdown versus 17.28% for dual momentum and 7.33% for trend. | Freeze the weights. The first formal review requires 252 new sessions. |
 | [When do local Greeks misstate portfolio risk?](https://github.com/Joannahenrydi/otc-derivatives-working-paper) | I compare sensitivities with full revaluation on a synthetic book and check pricing against 1,299 held-out SPXW call quotes across two dates. | Separate observed pricing errors from hypothetical funding and capital scenarios. |
 
@@ -25,9 +25,9 @@ The holdout result belongs to **v19**. Each version below answers a different qu
 
 ## Further research
 
-- [**Machine learning for stock ranking**](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage/tree/main/reports/ml_study) · Five estimators across 35 expanding-window folds. No model reliably improved on a fixed fundamental and momentum blend.
-- [**C++20 matching engine**](https://github.com/Joannahenrydi/kalman-pairs-trading/tree/main/cpp) · Price–time priority, partial fills, cancellation and differential testing against a Python book across 20,000 generated commands and 1,440 market snapshots.
-- [**Market microstructure**](https://github.com/Joannahenrydi/kalman-pairs-trading/tree/main/reports/microstructure) · A one-day ETHUSDT study contrasts short-horizon queue signals with adverse selection under simulated passive execution.
+- [**Machine learning for stock ranking**](https://github.com/Joannahenrydi/fundamental-alpha-ml) · Five estimators across 35 expanding-window folds. No model reliably improved on a fixed fundamental and momentum blend.
+- [**C++20 matching engine**](https://github.com/Joannahenrydi/cpp-limit-order-book) · Price–time priority, partial fills, cancellation and differential testing against a Python book across 20,000 generated commands and 1,440 market snapshots.
+- [**Market microstructure**](https://github.com/Joannahenrydi/market-microstructure-research) · A one-day ETHUSDT study contrasts short-horizon queue signals with adverse selection under simulated passive execution.
 - [Kalman ETF pairs](https://github.com/Joannahenrydi/kalman-pairs-trading) · No candidate passed the frozen cost screen. The simulated account stayed in cash.
 - [Dual momentum](https://github.com/Joannahenrydi/dual-momentum-multi-strategy) · Compare asset selection with the consolidated portfolio.
 - [OTC derivatives working paper](https://doi.org/10.6084/m9.figshare.35304436.v1) · [Two-page brief](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/executive_research_brief.pdf) · [Research release](https://github.com/Joannahenrydi/otc-derivatives-working-paper/releases/tag/v0.9.0)
