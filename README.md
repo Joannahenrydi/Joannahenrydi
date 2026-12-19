@@ -1,30 +1,33 @@
 # Joanna Yu, PhD
 
-**Quantitative Research | Derivatives Pricing | Systematic Investment | Financial Economics**
+**Quantitative Research · Systematic Trading · Equity Derivatives**
 
 [ORCID](https://orcid.org/0009-0001-1831-4302) · [LinkedIn](https://www.linkedin.com/in/jia-joanna-yu-phd-59a63a288/)
 
-Quantitative finance researcher with a PhD from The Hong Kong Polytechnic University, securities industry experience in trade-level derivatives P&L and financial analysis, and a Big Four background. My research connects numerical valuation, empirical risk forecasting and constrained optimization with trading, funding and institutional decisions.
+I study how trading costs, portfolio constraints and funding change the value of a signal or a hedge. My background combines a PhD from The Hong Kong Polytechnic University with trade-level derivatives P&L analysis in securities and audit experience at a Big Four firm.
 
-## Research portfolio
+## Selected research
 
-| Research domain | Focus |
-| --- | --- |
-| Q-Measure Research | Risk-neutral valuation, structured products, Greeks and dynamic hedging |
-| Derivatives Economics | FCN/TRS substitution, funding, collateral, liquidity and capital allocation |
-| Quantitative Risk | VaR, expected shortfall, model validation and stress testing |
-| Financial & Regulatory Economics | Institutional decisions, structural models and policy counterfactuals |
-| P-Measure Research | Systematic investing, statistical arbitrage and portfolio construction |
+| Research question | Evidence | Decision |
+| --- | --- | --- |
+| [Did cross-asset trend survive a holdout?](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test) | Net Sharpe fell from 0.927 in development to 0.150 in 2021–2024. Doubling costs on the same trades reduced it to 0.147. | Keep trading disabled. The strategy failed a subsequent start-date stability test. |
+| [Can softer factor limits rescue relative value?](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) | Development net Sharpe fell from −0.141 with exact neutrality to −0.652 with soft penalties. A separate incremental cost test admitted 0 of 201 decisions. | Reject the strategy. The next study requires point-in-time fundamentals. |
+| [What does combining two momentum strategies buy?](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1) | On reused 2017–2020 data, the 50/50 mix had a 10.35% drawdown versus 17.28% for dual momentum and 7.33% for trend. | Freeze the weights. The first formal review requires 252 new sessions. |
+| [When do local Greeks misstate portfolio risk?](https://github.com/Joannahenrydi/otc-derivatives-working-paper) | I compare sensitivities with full revaluation on a synthetic book and check pricing against 1,299 held-out SPXW call quotes across two dates. | Separate observed pricing errors from hypothetical funding and capital scenarios. |
 
-## Research Reports
+## Cross-asset trend research history
 
-**Risk Measurement, Funding Economics, and Regulatory-Constrained Product Allocation in OTC Derivatives Markets**
+The holdout result belongs to **v19**. Each version below answers a different question.
 
-Public working paper, v0.9.0 · [Figshare DOI](https://doi.org/10.6084/m9.figshare.35304436.v1) · [Research release](https://github.com/Joannahenrydi/otc-derivatives-working-paper/releases/tag/v0.9.0)
+- **[v19 and v19.1](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test)** · Test a frozen rule, then measure how entry dates affect 21-session returns. Mean returns were negative for starts in 2021 and 2022.
+- **[v29.4 drawdown experiments](https://github.com/Joannahenrydi/defensive-tsmom-v29-4-drawdown-overlay) and [v32 position stops](https://github.com/Joannahenrydi/defensive-tsmom-v32-development)** · Compare drawdown controls and examine how the acceptance criteria affect interpretation.
+- **[v33 multi-horizon trend](https://github.com/Joannahenrydi/cross-asset-tsmom)** · Combine 63-, 126- and 252-session signals. On reused 2017–2020 development data, net CAGR was 5.31%, net Sharpe 1.076 and maximum drawdown 7.33%. Independent validation is pending.
 
-The study compares local sensitivities with full revaluation for decisions on a synthetic derivatives book. Pricing validation uses 1,299 held-out SPXW call quotations across two dates. Product allocation is evaluated under proxy funding costs and hypothetical resource limits, including historical market shocks.
+## Further research
 
-## Selected projects
+- [Kalman ETF pairs](https://github.com/Joannahenrydi/kalman-pairs-trading) · No candidate passed the frozen cost screen. The simulated account stayed in cash.
+- [Dual momentum](https://github.com/Joannahenrydi/dual-momentum-multi-strategy) · Compare asset selection with the consolidated portfolio.
+- [OTC derivatives working paper](https://doi.org/10.6084/m9.figshare.35304436.v1) · [Two-page brief](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/executive_research_brief.pdf) · [Research release](https://github.com/Joannahenrydi/otc-derivatives-working-paper/releases/tag/v0.9.0)
 
 ### Derivatives pricing and structural economics
 
@@ -40,17 +43,6 @@ The study compares local sensitivities with full revaluation for decisions on a 
 - [**Quantitative Risk Modeling & Validation**](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation) covers formal Kupiec and Christoffersen tests, joint VaR/ES calibration and scoring, finite-sample test power, and nonlinear option stress against full revaluation.
 - The synthetic 99% VaR benchmark recorded 13 exceptions across 1,250 observations. The public ETF study evaluated five models on 4,762 sequential one-day forecasts. GARCH–Student-t led joint scoring, while its 99% VaR failed the finite-sample-calibrated coverage and independence tests.
 
-### Systematic investment research
-
-| Project | Selected result | Status |
-| --- | --- | --- |
-| [Cross-Asset TSMOM](https://github.com/Joannahenrydi/cross-asset-tsmom) | Net Sharpe 1.076 under modeled implementation costs | Frozen candidate |
-| [Portfolio Statistical Arbitrage](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) | Cost-aware factor-constrained relative value, with no trades admitted by the v13 cost gate | Point-in-time data gated |
-| [Dual Momentum & Multi-Strategy](https://github.com/Joannahenrydi/dual-momentum-multi-strategy) | Dual Momentum net CAGR 10.26%. Multi-Strategy net Sharpe 0.945 | Historical development |
-| [Kalman Pairs Trading](https://github.com/Joannahenrydi/kalman-pairs-trading) | No candidate passed the frozen cost-aware acceptance criteria | Candidates rejected |
-
-Reported TSMOM, Dual Momentum and Multi-Strategy figures reuse 2017–2020 development data. Independent prospective validation remains pending.
-
 ## Research practice
 
 My projects use version-controlled experiments, explicit funding and execution assumptions, numerical convergence checks, and independent benchmarks where available. I distinguish market observations from model estimates and synthetic policy counterfactuals, and publish negative results alongside favorable ones. Independent research uses public information and independently constructed models.
@@ -61,5 +53,3 @@ My projects use version-controlled experiments, explicit funding and execution a
 - **Big Four** · Financial audit, internal controls, reporting and analytics automation
 - **Education** · PhD, The Hong Kong Polytechnic University · Master's degree, Waseda University · ACCA Affiliate
 - **Programming** · Python, R, SQL, VBA
-
-**Research interests** · Front Office Quant · Desk Quant · Derivatives Research · Systematic Investment · Quantitative Risk · Financial Economics
