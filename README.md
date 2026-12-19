@@ -25,6 +25,7 @@ The holdout result belongs to **v19**. Each version below answers a different qu
 
 ## Further research
 
+- [**Market microstructure**](https://github.com/Joannahenrydi/kalman-pairs-trading/tree/main/reports/microstructure) · A one-day ETHUSDT study contrasts short-horizon queue signals with adverse selection under simulated passive execution.
 - [Kalman ETF pairs](https://github.com/Joannahenrydi/kalman-pairs-trading) · No candidate passed the frozen cost screen. The simulated account stayed in cash.
 - [Dual momentum](https://github.com/Joannahenrydi/dual-momentum-multi-strategy) · Compare asset selection with the consolidated portfolio.
 - [OTC derivatives working paper](https://doi.org/10.6084/m9.figshare.35304436.v1) · [Two-page brief](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/executive_research_brief.pdf) · [Research release](https://github.com/Joannahenrydi/otc-derivatives-working-paper/releases/tag/v0.9.0)
