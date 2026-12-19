@@ -32,6 +32,7 @@ The holdout result belongs to **v19**. Each version below answers a different qu
 ### Derivatives pricing and structural economics
 
 - [**FCN/TRS Structural Economics**](https://github.com/Joannahenrydi/fcn-trs-structural-economics) studies pricing equivalence, fair TRS financing spreads and residual risk. The [v0.5.6 release](https://github.com/Joannahenrydi/fcn-trs-structural-economics/releases/tag/v0.5.6) freezes the historical replay, independently reconciled P&L, Treasury funding, legal-entity stress and partial closeout experiments. Subsequent v0.6 experiments compare GBM, synthetic Heston and Worst-of dependence.
+- [**Volatility and hedge attribution**](https://github.com/Joannahenrydi/structured-products-pricing-and-hedging/tree/main/results/volatility) compares VIX with subsequent realized volatility across 108 monthly windows and separates modeled call P&L into Greeks, hedge timing and costs.
 - [**Structured Products Pricing & Hedging**](https://github.com/Joannahenrydi/structured-products-pricing-and-hedging) prices path-dependent Snowballs and FCNs, checks Monte Carlo convergence and Greeks stability, and tests issuer-side Delta hedging under explicit costs and a volatility mismatch. Daily hedging reduced simulated P&L dispersion for both notes across 1,024 paired synthetic paths.
 
 ### Financial and regulatory economics
