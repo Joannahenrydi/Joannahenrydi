@@ -6,6 +6,13 @@
 
 I study how trading costs, portfolio constraints and funding change the value of a signal or a hedge.
 
+## Selected research
+
+- **[FCN/TRS structural economics](https://github.com/Joannahenrydi/fcn-trs-structural-economics)** — Estimated fair financing spreads for total return swaps and reconciled P&L in a historical replay. Tested how funding costs and partial closeouts affect the economics of hedging fixed coupon notes.
+- **[Snowball and FCN hedging](https://github.com/Joannahenrydi/structured-products-pricing-and-hedging)** — Daily delta hedging reduced issuer P&L dispersion for both products across 1,024 paired simulated paths. The tests included trading costs and a volatility mismatch.
+- **[C++20 matching engine](https://github.com/Joannahenrydi/cpp-limit-order-book)** — Implemented price–time priority, partial fills and cancellations. Checked the engine against a Python reference using 20,000 generated commands and 1,440 market snapshots.
+- **[VaR and expected shortfall validation](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation)** — Compared five models across 4,762 one-day ETF forecasts using joint VaR/ES scores, coverage tests and tests for clustering of exceptions.
+
 ## Featured repositories
 
 | Research Area | Featured Repository |
@@ -16,29 +23,9 @@ I study how trading costs, portfolio constraints and funding change the value of
 | Derivatives Pricing | [OTC Derivatives Working Paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper) |
 | Quantitative Risk | [Quantitative Risk Modeling](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation) |
 
-## Selected research
-
-| Research question | Evidence | Decision |
-| --- | --- | --- |
-| [Did cross-asset trend survive a holdout?](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test) | Net Sharpe fell from 0.927 in development to 0.150 in 2021–2024. Doubling costs on the same trades reduced it to 0.147. | Keep trading disabled. The strategy failed a subsequent start-date stability test. |
-| [Can softer factor limits rescue relative value?](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) | Development net Sharpe fell from −0.141 with exact neutrality to −0.652 with soft penalties. A separate incremental cost test admitted 0 of 201 decisions. | Reject v13. [A separate fundamental study](https://github.com/Joannahenrydi/fundamental-alpha-ml/tree/main/reports/predictability_b) found no clear 21-session edge for the blended score (rank IC −0.0040 across 35 dates). |
-| [What does combining two momentum strategies buy?](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1) | On reused 2017–2020 data, the 50/50 mix had a 10.35% drawdown versus 17.28% for dual momentum and 7.33% for trend. | Freeze the weights. The first formal review requires 252 new sessions. |
-| [When do local Greeks misstate portfolio risk?](https://github.com/Joannahenrydi/otc-derivatives-working-paper) | I compare sensitivities with full revaluation on a synthetic book and check pricing against 1,299 held-out SPXW call quotes across two dates. | Separate observed pricing errors from hypothetical funding and capital scenarios. |
-
-## Cross-asset trend research history
-
-The holdout result belongs to **v19**. Each version below answers a different question.
-
-- **[v19 and v19.1](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test)** · Test a frozen rule, then measure how entry dates affect 21-session returns. Mean returns were negative for starts in 2021 and 2022.
-- **[v29.4 drawdown experiments](https://github.com/Joannahenrydi/defensive-tsmom-v29-4-drawdown-overlay) and [v32 position stops](https://github.com/Joannahenrydi/defensive-tsmom-v32-development)** · Compare drawdown controls and examine how the acceptance criteria affect interpretation.
-- **[v33 multi-horizon trend](https://github.com/Joannahenrydi/cross-asset-tsmom)** · Combine 63-, 126- and 252-session signals. On reused 2017–2020 development data, net CAGR was 5.31%, net Sharpe 1.076 and maximum drawdown 7.33%. Independent validation is pending.
-
 ## Further research
 
-- [**Machine learning for stock ranking**](https://github.com/Joannahenrydi/fundamental-alpha-ml) · Five estimators across 35 expanding-window folds. No model reliably improved on a fixed fundamental and momentum blend.
-- [**C++20 matching engine**](https://github.com/Joannahenrydi/cpp-limit-order-book) · Price–time priority, partial fills, cancellation and differential testing against a Python book across 20,000 generated commands and 1,440 market snapshots.
 - [**Market microstructure**](https://github.com/Joannahenrydi/market-microstructure-research) · A one-day ETHUSDT study contrasts short-horizon queue signals with adverse selection under simulated passive execution.
-- [Kalman ETF pairs](https://github.com/Joannahenrydi/kalman-pairs-trading) · No candidate passed the frozen cost screen. The simulated account stayed in cash.
 - [Dual momentum](https://github.com/Joannahenrydi/dual-momentum-multi-strategy) · Compare asset selection with the consolidated portfolio.
 - [OTC derivatives working paper](https://doi.org/10.6084/m9.figshare.35304436.v1) · [Two-page brief](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/executive_research_brief.pdf) · [Research release](https://github.com/Joannahenrydi/otc-derivatives-working-paper/releases/tag/v0.9.0)
 
@@ -55,11 +42,31 @@ The holdout result belongs to **v19**. Each version below answers a different qu
 ### Quantitative risk and model validation
 
 - [**Quantitative Risk Modeling & Validation**](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation) covers formal Kupiec and Christoffersen tests, joint VaR/ES calibration and scoring, finite-sample test power, and nonlinear option stress against full revaluation.
-- The synthetic 99% VaR benchmark recorded 13 exceptions across 1,250 observations. The public ETF study evaluated five models on 4,762 sequential one-day forecasts. GARCH–Student-t led joint scoring, while its 99% VaR failed the finite-sample-calibrated coverage and independence tests.
 
 ## Research practice
 
 My projects use version-controlled experiments, explicit funding and execution assumptions, numerical convergence checks, and independent benchmarks where available. I distinguish market observations from model estimates and synthetic policy counterfactuals, and publish negative results alongside favorable ones. Independent research uses public information and independently constructed models.
+
+### Validation results and research decisions
+
+| Research question | Evidence | Decision |
+| --- | --- | --- |
+| [What does combining two momentum strategies buy?](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1) | On reused 2017–2020 data, the 50/50 mix had a 10.35% drawdown versus 17.28% for dual momentum and 7.33% for trend. | Freeze the weights. The first formal review requires 252 new sessions. |
+| [When do local Greeks misstate portfolio risk?](https://github.com/Joannahenrydi/otc-derivatives-working-paper) | I compare sensitivities with full revaluation on a synthetic book and check pricing against 1,299 held-out SPXW call quotes across two dates. | Separate observed pricing errors from hypothetical funding and capital scenarios. |
+| [Did cross-asset trend survive a holdout?](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test) | Net Sharpe fell from 0.927 in development to 0.150 in 2021–2024. Doubling costs on the same trades reduced it to 0.147. | Keep trading disabled. The strategy failed a subsequent start-date stability test. |
+| [Can softer factor limits rescue relative value?](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) | Development net Sharpe fell from −0.141 with exact neutrality to −0.652 with soft penalties. A separate incremental cost test admitted 0 of 201 decisions. | Reject v13. [A separate fundamental study](https://github.com/Joannahenrydi/fundamental-alpha-ml/tree/main/reports/predictability_b) found no clear 21-session edge for the blended score (rank IC −0.0040 across 35 dates). |
+
+- [**Machine learning for stock ranking**](https://github.com/Joannahenrydi/fundamental-alpha-ml) · Five estimators across 35 expanding-window folds. No model reliably improved on a fixed fundamental and momentum blend.
+- [Kalman ETF pairs](https://github.com/Joannahenrydi/kalman-pairs-trading) · No candidate passed the frozen cost screen. The simulated account stayed in cash.
+- The synthetic 99% VaR benchmark recorded 13 exceptions across 1,250 observations. The public ETF study evaluated five models on 4,762 sequential one-day forecasts. GARCH–Student-t led joint scoring, while its 99% VaR failed the finite-sample-calibrated coverage and independence tests.
+
+### Cross-asset trend research history
+
+The holdout result belongs to **v19**. Each version below answers a different question.
+
+- **[v19 and v19.1](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test)** · Test a frozen rule, then measure how entry dates affect 21-session returns. Mean returns were negative for starts in 2021 and 2022.
+- **[v29.4 drawdown experiments](https://github.com/Joannahenrydi/defensive-tsmom-v29-4-drawdown-overlay) and [v32 position stops](https://github.com/Joannahenrydi/defensive-tsmom-v32-development)** · Compare drawdown controls and examine how the acceptance criteria affect interpretation.
+- **[v33 multi-horizon trend](https://github.com/Joannahenrydi/cross-asset-tsmom)** · Combine 63-, 126- and 252-session signals. On reused 2017–2020 development data, net CAGR was 5.31%, net Sharpe 1.076 and maximum drawdown 7.33%. Independent validation is pending.
 
 ## Experience and qualifications
 
