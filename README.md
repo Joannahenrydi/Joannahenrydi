@@ -1,17 +1,20 @@
 # Joanna Yu, PhD
 
-**Quantitative Research · Systematic Trading · Equity Derivatives**
+**Quantitative Research | Systematic Trading | Alpha Research | Machine Learning | Portfolio Optimization**
 
 [ORCID](https://orcid.org/0009-0001-1831-4302) · [LinkedIn](https://www.linkedin.com/in/jia-joanna-yu-phd-59a63a288/)
 
-I study how trading costs, portfolio constraints and funding change the value of a signal or a hedge.
+I research systematic trading signals and portfolio construction across 356 U.S. equities and 45 cross-asset ETFs. I test how much of a signal survives trading costs and portfolio constraints.
 
 ## Selected research
 
-- **[FCN/TRS structural economics](https://github.com/Joannahenrydi/fcn-trs-structural-economics)** — Estimated fair financing spreads for total return swaps and reconciled P&L in a historical replay. Tested how funding costs and partial closeouts affect the economics of hedging fixed coupon notes.
-- **[Snowball and FCN hedging](https://github.com/Joannahenrydi/structured-products-pricing-and-hedging)** — Daily delta hedging reduced issuer P&L dispersion for both products across 1,024 paired simulated paths. The tests included trading costs and a volatility mismatch.
-- **[C++20 matching engine](https://github.com/Joannahenrydi/cpp-limit-order-book)** — Implemented price–time priority, partial fills and cancellations. Checked the engine against a Python reference using 20,000 generated commands and 1,440 market snapshots.
-- **[VaR and expected shortfall validation](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation)** — Compared five models across 4,762 one-day ETF forecasts using joint VaR/ES scores, coverage tests and tests for clustering of exceptions.
+**[Cross-asset time-series momentum](https://github.com/Joannahenrydi/cross-asset-tsmom)**
+
+On reused 2017–2020 development data, v33 returned 5.31% net annualized with a 1.076 net Sharpe ratio and a 7.33% maximum drawdown. Doubling transaction costs on the same trades reduced net Sharpe to 1.073. Independent validation is pending.
+
+**[Portfolio construction](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1)**
+
+Over the same period, a 50/50 mix of dual momentum and trend reduced maximum drawdown from 17.28% for dual momentum alone to 10.35%. Trend alone had a 7.33% drawdown.
 
 ## Featured repositories
 
@@ -22,6 +25,13 @@ I study how trading costs, portfolio constraints and funding change the value of
 | Statistical Arbitrage | [Equity Stat Arb](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) |
 | Derivatives Pricing | [OTC Derivatives Working Paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper) |
 | Quantitative Risk | [Quantitative Risk Modeling](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation) |
+
+### Derivatives, execution and risk
+
+- **[FCN/TRS structural economics](https://github.com/Joannahenrydi/fcn-trs-structural-economics)** — Estimated fair financing spreads for total return swaps and reconciled P&L in a historical replay. Tested how funding costs and partial closeouts affect the economics of hedging fixed coupon notes.
+- **[Snowball and FCN hedging](https://github.com/Joannahenrydi/structured-products-pricing-and-hedging)** — Daily delta hedging reduced issuer P&L dispersion for both products across 1,024 paired simulated paths. The tests included trading costs and a volatility mismatch.
+- **[C++20 matching engine](https://github.com/Joannahenrydi/cpp-limit-order-book)** — Implemented price–time priority, partial fills and cancellations. Checked the engine against a Python reference using 20,000 generated commands and 1,440 market snapshots.
+- **[VaR and expected shortfall validation](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation)** — Compared five models across 4,762 one-day ETF forecasts using joint VaR/ES scores, coverage tests and tests for clustering of exceptions.
 
 ## Further research
 
@@ -47,6 +57,9 @@ I study how trading costs, portfolio constraints and funding change the value of
 
 My projects use version-controlled experiments, explicit funding and execution assumptions, numerical convergence checks, and independent benchmarks where available. I distinguish market observations from model estimates and synthetic policy counterfactuals, and publish negative results alongside favorable ones. Independent research uses public information and independently constructed models.
 
+<details>
+<summary>Validation results, rejected models and version history</summary>
+
 ### Validation results and research decisions
 
 | Research question | Evidence | Decision |
@@ -67,6 +80,8 @@ The holdout result belongs to **v19**. Each version below answers a different qu
 - **[v19 and v19.1](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test)** · Test a frozen rule, then measure how entry dates affect 21-session returns. Mean returns were negative for starts in 2021 and 2022.
 - **[v29.4 drawdown experiments](https://github.com/Joannahenrydi/defensive-tsmom-v29-4-drawdown-overlay) and [v32 position stops](https://github.com/Joannahenrydi/defensive-tsmom-v32-development)** · Compare drawdown controls and examine how the acceptance criteria affect interpretation.
 - **[v33 multi-horizon trend](https://github.com/Joannahenrydi/cross-asset-tsmom)** · Combine 63-, 126- and 252-session signals. On reused 2017–2020 development data, net CAGR was 5.31%, net Sharpe 1.076 and maximum drawdown 7.33%. Independent validation is pending.
+
+</details>
 
 ## Experience and qualifications
 
