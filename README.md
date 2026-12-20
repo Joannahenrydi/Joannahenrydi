@@ -4,7 +4,17 @@
 
 [ORCID](https://orcid.org/0009-0001-1831-4302) · [LinkedIn](https://www.linkedin.com/in/jia-joanna-yu-phd-59a63a288/)
 
-I study how trading costs, portfolio constraints and funding change the value of a signal or a hedge. My background combines a PhD from The Hong Kong Polytechnic University with trade-level derivatives P&L analysis in securities and audit experience at a Big Four firm.
+I study how trading costs, portfolio constraints and funding change the value of a signal or a hedge.
+
+## Featured repositories
+
+| Research Area | Featured Repository |
+| --- | --- |
+| Systematic Investment | [Cross-Asset TSMOM](https://github.com/Joannahenrydi/cross-asset-tsmom) |
+| Portfolio Construction | [Multi-Strategy Portfolio](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1) |
+| Statistical Arbitrage | [Equity Stat Arb](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) |
+| Derivatives Pricing | [OTC Derivatives Working Paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper) |
+| Quantitative Risk | [Quantitative Risk Modeling](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation) |
 
 ## Selected research
 
