@@ -1,41 +1,50 @@
 # Joanna Yu, PhD
 
-**Quantitative Research | OTC Derivatives | Model Risk | Systematic Trading**
+**Quantitative Research | OTC Derivatives & FICC Strats | Model Risk & Market Risk**
 
 [ORCID](https://orcid.org/0009-0001-1831-4302) · [LinkedIn](https://www.linkedin.com/in/jia-joanna-yu-phd-59a63a288/)
 
-## [OTC Derivatives Working Paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper)
+I build pricing, funding and capital frameworks for OTC derivatives, and validate market-risk models against full revaluation.
 
-I compare local Greeks with full revaluation on a synthetic portfolio and study how funding costs, capital limits and liquidity constraints affect product allocation.
+## OTC Derivatives Working Paper
+
+Pricing, funding and capital allocation for OTC derivatives, with local Greeks compared against full revaluation.
 
 - **Market validation** · Across two dates, 1,278 of 1,299 held-out SPXW call prices (**98.4%**) fell within the quoted bid–ask spread.
 - **Pricing accuracy** · Interpolating implied volatility reduced mean absolute pricing error by **56–65%** relative to direct price interpolation.
-- **[Reproducibility](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/validation_report.md)** · All **28 baseline tests passed**. Regenerated files matched byte for byte in an internal check using the original licensed data.
+- **Model risk** · Compared local Greeks with full revaluation on a synthetic portfolio; 30 Greeks-selected portfolios breached full-revaluation limits, with zero economic regret across 123 feasible portfolios.
+- **Reproducibility** · All **28 baseline tests passed**. Regenerated files matched byte for byte in an internal check using the original licensed data.
 
-[Two-page brief](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/executive_research_brief.pdf) · [Working paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/working_paper.pdf) · [Replication code](https://github.com/Joannahenrydi/otc-derivatives-working-paper/tree/main/replication) · [Release v0.9.0](https://github.com/Joannahenrydi/otc-derivatives-working-paper/releases/tag/v0.9.0)
+[Two-page brief](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/executive_research_brief.pdf) · [Working paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/working_paper.pdf) · [Replication code](https://github.com/Joannahenrydi/otc-derivatives-working-paper/tree/main/replication) · [Release v0.9.0](https://github.com/Joannahenrydi/otc-derivatives-working-paper/releases/tag/v0.9.0) · [Figshare DOI](https://doi.org/10.6084/m9.figshare.35304436.v1)
+
+## Market Risk & Model Validation
+
+- **VaR / Expected Shortfall** · Kupiec, Christoffersen and joint VaR–ES backtests; finite-sample calibration and statistical power across 180,000 simulated sequences.
+- **Empirical risk** · Five models across 4,762 one-day ETF forecasts; GARCH(1,1)-Student-t led joint scoring but failed finite-sample-calibrated 99% VaR coverage and independence tests.
+- **Nonlinear derivatives risk** · Full option revaluation vs sensitivity approximations; Gamma reduced synthetic ES error by ~94%, with residual model risk under extreme joint shocks.
+- **FRTB** · Illustrative liquidity-horizon aggregation and stressed ES based on selected Basel III MAR33 methodologies. Not a production regulatory calculation.
+
+[Quantitative Risk Modeling & Validation](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation)
 
 ## Systematic research and portfolio construction
 
-**[Defensive TSMOM v19 · 2021–2024 locked test](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test)** passed the minimum criteria with 0.51% net CAGR, but net Sharpe fell from 0.927 to **0.150** and a later start-date stability test failed.
+**[Defensive TSMOM v19 · 2021–2024 locked test](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test)** passed the minimum criteria with 0.51% net CAGR, but net Sharpe fell from 0.927 to **0.150** and a later start-date stability test failed. Trading remains disabled.
 
 **[Cross-asset trend v33 T1](https://github.com/Joannahenrydi/cross-asset-tsmom)** returned 5.31% net annualized with a 1.076 net Sharpe and 7.33% maximum drawdown on reused 2017–2020 development data. Repeated model selection can inflate Sharpe. The [validation audit](https://github.com/Joannahenrydi/cross-asset-tsmom/tree/main/validation) reports no independent observations for v33. The 2021–2024 holdout tested v19 only.
 
+**[Portfolio construction](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1)** · Over the same period, a 50/50 mix of dual momentum and trend reduced maximum drawdown from 17.28% for dual momentum alone to 10.35%. Trend alone had a 7.33% drawdown.
+
 [Selected version history](#cross-asset-trend-research-history) · [Rejected models and research decisions](#validation-results-and-research-decisions) · [Frozen protocol](https://github.com/Joannahenrydi/cross-asset-tsmom/blob/main/docs/TSMOM_V33_T1_PROTOCOL.md)
-
-
-**[Portfolio construction](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1)**
-
-Over the same period, a 50/50 mix of dual momentum and trend reduced maximum drawdown from 17.28% for dual momentum alone to 10.35%. Trend alone had a 7.33% drawdown.
 
 ## Featured repositories
 
 | Research Area | Featured Repository |
 | --- | --- |
+| Derivatives Pricing | [OTC Derivatives Working Paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper) |
+| Quantitative Risk | [Quantitative Risk Modeling](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation) |
 | Systematic Investment | [Cross-Asset TSMOM](https://github.com/Joannahenrydi/cross-asset-tsmom) |
 | Portfolio Construction | [Multi-Strategy Portfolio](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1) |
 | Statistical Arbitrage | [Equity Stat Arb](https://github.com/Joannahenrydi/portfolio-statistical-arbitrage) |
-| Derivatives Pricing | [OTC Derivatives Working Paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper) |
-| Quantitative Risk | [Quantitative Risk Modeling](https://github.com/Joannahenrydi/quantitative-risk-modeling-and-validation) |
 
 ### Derivatives, execution and risk
 
