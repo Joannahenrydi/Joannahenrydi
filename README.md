@@ -4,7 +4,7 @@
 
 [ORCID](https://orcid.org/0009-0001-1831-4302) · [LinkedIn](https://www.linkedin.com/in/jia-joanna-yu-phd-59a63a288/)
 
-## Flagship · [OTC Derivatives Working Paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper)
+## [OTC Derivatives Working Paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper)
 
 I compare local Greeks with full revaluation on a synthetic portfolio and study how funding costs, capital limits and liquidity constraints affect product allocation.
 
