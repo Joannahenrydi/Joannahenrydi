@@ -1,16 +1,27 @@
 # Joanna Yu, PhD
 
-**Quantitative Research | Systematic Trading | Alpha Research | Machine Learning | Portfolio Optimization**
+**Quantitative Research | OTC Derivatives | Model Risk | Systematic Trading**
 
 [ORCID](https://orcid.org/0009-0001-1831-4302) · [LinkedIn](https://www.linkedin.com/in/jia-joanna-yu-phd-59a63a288/)
 
-I research systematic trading signals and portfolio construction across 356 U.S. equities and 45 cross-asset ETFs. I test how much of a signal survives trading costs and portfolio constraints.
+## Flagship · [OTC Derivatives Working Paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper)
 
-## Selected research
+I compare local Greeks with full revaluation on a synthetic portfolio and study how funding costs, capital limits and liquidity constraints affect product allocation.
 
-**[Cross-asset time-series momentum](https://github.com/Joannahenrydi/cross-asset-tsmom)**
+- **Market validation** · Across two dates, 1,278 of 1,299 held-out SPXW call prices (**98.4%**) fell within the quoted bid–ask spread.
+- **Pricing accuracy** · Interpolating implied volatility reduced mean absolute pricing error by **56–65%** relative to direct price interpolation.
+- **[Reproducibility](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/validation_report.md)** · All **28 baseline tests passed**. Regenerated files matched byte for byte in an internal check using the original licensed data.
 
-On reused 2017–2020 development data, v33 returned 5.31% net annualized with a 1.076 net Sharpe ratio and a 7.33% maximum drawdown. Doubling transaction costs on the same trades reduced net Sharpe to 1.073. Independent validation is pending.
+[Two-page brief](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/executive_research_brief.pdf) · [Working paper](https://github.com/Joannahenrydi/otc-derivatives-working-paper/blob/main/research_report/working_paper.pdf) · [Replication code](https://github.com/Joannahenrydi/otc-derivatives-working-paper/tree/main/replication) · [Release v0.9.0](https://github.com/Joannahenrydi/otc-derivatives-working-paper/releases/tag/v0.9.0)
+
+## Systematic research and portfolio construction
+
+**[Defensive TSMOM v19 · 2021–2024 locked test](https://github.com/Joannahenrydi/defensive-tsmom-v19-locked-test)** passed the minimum criteria with 0.51% net CAGR, but net Sharpe fell from 0.927 to **0.150** and a later start-date stability test failed.
+
+**[Cross-asset trend v33 T1](https://github.com/Joannahenrydi/cross-asset-tsmom)** returned 5.31% net annualized with a 1.076 net Sharpe and 7.33% maximum drawdown on reused 2017–2020 development data. Repeated model selection can inflate Sharpe. The [validation audit](https://github.com/Joannahenrydi/cross-asset-tsmom/tree/main/validation) reports no independent observations for v33. The 2021–2024 holdout tested v19 only.
+
+[Selected version history](#cross-asset-trend-research-history) · [Rejected models and research decisions](#validation-results-and-research-decisions) · [Frozen protocol](https://github.com/Joannahenrydi/cross-asset-tsmom/blob/main/docs/TSMOM_V33_T1_PROTOCOL.md)
+
 
 **[Portfolio construction](https://github.com/Joannahenrydi/multi-strategy-portfolio-v1)**
 
